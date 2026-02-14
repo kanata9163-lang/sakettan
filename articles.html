@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>コラム — 酒探</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">🍶</span><span class="logo-title">酒探</span><span class="logo-sub">Sakettan</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html"    class="nav-link">ホーム</a>
+        <a href="ranking.html"  class="nav-link">ランキング</a>
+        <a href="brands.html"   class="nav-link">銘柄一覧</a>
+        <a href="breweries.html" class="nav-link">酒蔵ガイド</a>
+        <a href="articles.html" class="nav-link active">コラム</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="メニュー"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero hero--short">
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1569096651661-820d0de8b4ab?w=1600&q=80')"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Column</div>
+      <h1 class="hero-title">日本酒コラム</h1>
+      <p class="hero-desc">SAKETIMESから収集した最新の日本酒記事</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section">
+      <div class="article-grid" id="articleGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">🍶</span><span class="logo-title">酒探</span></a></div>
+      <div class="footer-info"><p>データ出典: さけのわ (Sakenowa API) / SAKETIMES</p><p class="footer-note">最終更新: <span id="lastUpdate">—</span></p></div>
+      <div class="footer-links"><a href="ranking.html">ランキング</a><a href="brands.html">銘柄一覧</a><a href="breweries.html">酒蔵ガイド</a><a href="articles.html">コラム</a></div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="トップに戻る">↑</button>
+  <script src="data/sake_data.js"></script>
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>人気ランキング — 酒探</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">🍶</span>
+        <span class="logo-title">酒探</span>
+        <span class="logo-sub">Sakettan</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html"    class="nav-link">ホーム</a>
+        <a href="ranking.html"  class="nav-link active">ランキング</a>
+        <a href="brands.html"   class="nav-link">銘柄一覧</a>
+        <a href="breweries.html" class="nav-link">酒蔵ガイド</a>
+        <a href="articles.html" class="nav-link">コラム</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="メニュー"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="hero hero--short">
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1553621042-f6e147245754?w=1600&q=80')"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Ranking</div>
+      <h1 class="hero-title">人気ランキング</h1>
+      <p class="hero-desc">さけのわの評価データを基にした総合ランキング TOP 50</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- 総合ランキング -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">Overall</div>
+        <h2 class="section-title">総合ランキング TOP 50</h2>
+      </div>
+      <div class="ranking-grid" id="rankingGrid"></div>
+    </section>
+
+    <!-- 地域別ランキング -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">By Area</div>
+        <h2 class="section-title">地域別ランキング</h2>
+        <p class="section-desc">都道府県を選んで、その地域の人気銘柄を確認</p>
+      </div>
+      <div class="filter-bar" id="areaFilterBar"></div>
+      <div id="areaRankingContainer"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">🍶</span><span class="logo-title">酒探</span></a></div>
+      <div class="footer-info"><p>データ出典: さけのわ (Sakenowa API) / SAKETIMES</p><p class="footer-note">最終更新: <span id="lastUpdate">—</span></p></div>
+      <div class="footer-links"><a href="ranking.html">ランキング</a><a href="brands.html">銘柄一覧</a><a href="breweries.html">酒蔵ガイド</a><a href="articles.html">コラム</a></div>
+    </div>
+  </footer>
+  <button class="back-to-top" id="backToTop" aria-label="トップに戻る">↑</button>
+  <script src="data/sake_data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
