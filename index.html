@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>酒探 — 日本酒の世界を、もっと身近に</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">🍶</span>
+        <span class="logo-title">酒探</span>
+        <span class="logo-sub">Sakettan</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html"    class="nav-link active">ホーム</a>
+        <a href="ranking.html"  class="nav-link">ランキング</a>
+        <a href="brands.html"   class="nav-link">銘柄一覧</a>
+        <a href="breweries.html" class="nav-link">酒蔵ガイド</a>
+        <a href="articles.html" class="nav-link">コラム</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1516475429286-465d815a0df7?w=1600&q=80')"></div>
+    <div class="hero-content">
+      <div class="hero-eyebrow">Premium Sake Media</div>
+      <h1 class="hero-title">日本酒の世界を、もっと身近に</h1>
+      <p class="hero-desc">全国の銘酒・酒蔵・最新トレンドを<br>スクレイピングで収集し、美しくお届けします</p>
+      <div class="search-box">
+        <input type="text" id="globalSearch" class="search-input" placeholder="銘柄名・酒蔵名・地域で検索...">
+        <button class="search-btn" id="searchBtn"><span class="search-icon">🔍</span>検索</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-number" id="statRankings">—</span>
+        <span class="stat-label">ランキング掲載</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="statBrands">—</span>
+        <span class="stat-label">登録銘柄</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="statBreweries">—</span>
+        <span class="stat-label">酒蔵</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" id="statAreas">—</span>
+        <span class="stat-label">都道府県</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Feature Cards ===== -->
+  <main class="container">
+    <section class="section">
+      <div class="section-header">
+        <div class="section-label">Explore</div>
+        <h2 class="section-title">酒探でできること</h2>
+      </div>
+      <div class="feature-row">
+        <a href="ranking.html" class="feature-card">
+          <div class="card-bg" style="background-image:url('https://images.unsplash.com/photo-1553621042-f6e147245754?w=800&q=80')"></div>
+          <div class="card-content">
+            <div class="card-label">Ranking</div>
+            <div class="card-title">人気ランキング TOP 50</div>
+          </div>
+        </a>
+        <a href="brands.html" class="feature-card">
+          <div class="card-bg" style="background-image:url('images/photo-1528360983277-13d401cdc186.png')"></div>
+          <div class="card-content">
+            <div class="card-label">Brands</div>
+            <div class="card-title">全国 3,000超の銘柄を探索</div>
+          </div>
+        </a>
+      </div>
+      <div class="feature-row">
+        <a href="breweries.html" class="feature-card">
+          <div class="card-bg" style="background-image:url('images/photo-1480796927426-f609979314bd.png')"></div>
+          <div class="card-content">
+            <div class="card-label">Breweries</div>
+            <div class="card-title">1,700超の酒蔵ガイド</div>
+          </div>
+        </a>
+        <a href="articles.html" class="feature-card">
+          <div class="card-bg" style="background-image:url('https://images.unsplash.com/photo-1569096651661-820d0de8b4ab?w=800&q=80')"></div>
+          <div class="card-content">
+            <div class="card-label">Column</div>
+            <div class="card-title">日本酒コラム・最新記事</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Top 10 Preview ===== -->
+    <section class="section" id="topRanking">
+      <div class="section-header">
+        <div class="section-label">Ranking</div>
+        <h2 class="section-title">今月の人気 TOP 10</h2>
+        <p class="section-desc">さけのわのデータをもとにした総合ランキング</p>
+      </div>
+      <div class="ranking-grid" id="rankingPreview"></div>
+      <div style="text-align:center;margin-top:32px">
+        <a href="ranking.html" class="filter-btn active" style="display:inline-block;padding:12px 32px;font-size:14px">ランキング全件を見る →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">🍶</span>
+          <span class="logo-title">酒探</span>
+        </a>
+      </div>
+      <div class="footer-info">
+        <p>データ出典: さけのわ (Sakenowa API) / SAKETIMES</p>
+        <p class="footer-note">本サイトはスクレイピング・API連携による情報収集のデモサイトです。<br>最終更新: <span id="lastUpdate">—</span></p>
+      </div>
+      <div class="footer-links">
+        <a href="ranking.html">ランキング</a>
+        <a href="brands.html">銘柄一覧</a>
+        <a href="breweries.html">酒蔵ガイド</a>
+        <a href="articles.html">コラム</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="トップに戻る">↑</button>
+  <script src="data/sake_data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
